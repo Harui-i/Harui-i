@@ -1,4 +1,5 @@
-https://cp-logo.vercel.app/atcoder/Harui
+
+![Badge](https://cp-logo.vercel.app/atcoder/Harui)
 
 - 👋 Hi, I’m @Harui-i
 - 👀 I’m interested in ... Competitive programming and Bitcoin.
